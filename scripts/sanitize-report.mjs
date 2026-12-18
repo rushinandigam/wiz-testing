@@ -1,5 +1,5 @@
-import fs from 'node:fs';
-import path from 'node:path';
+const fs = require('node:fs');
+const path = require('node:path');
 
 const inputFile = 'test-results/results.json';
 const outputFile = 'dashboard/results.json';
