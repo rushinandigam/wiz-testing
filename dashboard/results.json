@@ -1,10 +1,467 @@
 {
   "project": "Wiz API Testing",
-  "generatedAt": null,
-  "total": 0,
-  "passed": 0,
-  "failed": 0,
-  "skipped": 0,
+  "generatedAt": "2026-12-18T08:30:36.492Z",
+  "total": 57,
+  "passed": 34,
+  "failed": 22,
+  "skipped": 1,
   "flaky": 0,
-  "tests": []
+  "tests": [
+    {
+      "story": "WIZ-16",
+      "file": "change-password.spec.js",
+      "title": "should reject incorrect current password",
+      "status": "failed",
+      "duration": 803,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-16",
+      "file": "change-password.spec.js",
+      "title": "should reject invalid new password: short",
+      "status": "failed",
+      "duration": 864,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-16",
+      "file": "change-password.spec.js",
+      "title": "should reject invalid new password: lowercase123!",
+      "status": "failed",
+      "duration": 782,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-16",
+      "file": "change-password.spec.js",
+      "title": "should reject invalid new password: UPPERCASE123!",
+      "status": "failed",
+      "duration": 844,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-16",
+      "file": "change-password.spec.js",
+      "title": "should reject invalid new password: NoDigits!!",
+      "status": "failed",
+      "duration": 851,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-16",
+      "file": "change-password.spec.js",
+      "title": "should reject invalid new password: NoSpecial123",
+      "status": "failed",
+      "duration": 1036,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-16",
+      "file": "change-password.spec.js",
+      "title": "should reject missing new password",
+      "status": "failed",
+      "duration": 717,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-16",
+      "file": "change-password.spec.js",
+      "title": "should reject invalid token",
+      "status": "passed",
+      "duration": 905,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-16",
+      "file": "change-password.spec.js",
+      "title": "head - should change password and login with new password",
+      "status": "failed",
+      "duration": 753,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-16",
+      "file": "change-password.spec.js",
+      "title": "monitor - should change password and login with new password",
+      "status": "failed",
+      "duration": 832,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-16",
+      "file": "change-password.spec.js",
+      "title": "student - should change password and login with new password",
+      "status": "failed",
+      "duration": 853,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-17",
+      "file": "forgot-password.spec.js",
+      "title": "Head should request own password recovery",
+      "status": "passed",
+      "duration": 791,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-17",
+      "file": "forgot-password.spec.js",
+      "title": "should not disclose whether a user exists",
+      "status": "passed",
+      "duration": 1097,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-17",
+      "file": "forgot-password.spec.js",
+      "title": "should reject missing UID",
+      "status": "passed",
+      "duration": 741,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-17",
+      "file": "forgot-password.spec.js",
+      "title": "should reject missing institution ID",
+      "status": "passed",
+      "duration": 758,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-17",
+      "file": "forgot-password.spec.js",
+      "title": "Head should reset a disposable Student/Monitor account",
+      "status": "skipped",
+      "duration": 3,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-17",
+      "file": "forgot-password.spec.js",
+      "title": "should reject recovery request with invalid data types",
+      "status": "passed",
+      "duration": 798,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-15",
+      "file": "login.spec.js",
+      "title": "head - should login successfully",
+      "status": "failed",
+      "duration": 772,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-15",
+      "file": "login.spec.js",
+      "title": "monitor - should login successfully",
+      "status": "failed",
+      "duration": 878,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-15",
+      "file": "login.spec.js",
+      "title": "student - should login successfully",
+      "status": "failed",
+      "duration": 774,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-15",
+      "file": "login.spec.js",
+      "title": "should reject incorrect password",
+      "status": "passed",
+      "duration": 825,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-15",
+      "file": "login.spec.js",
+      "title": "should reject nonexistent institution ID",
+      "status": "failed",
+      "duration": 811,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-15",
+      "file": "login.spec.js",
+      "title": "should reject role mismatch",
+      "status": "passed",
+      "duration": 904,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-15",
+      "file": "login.spec.js",
+      "title": "should reject missing password",
+      "status": "passed",
+      "duration": 805,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-15",
+      "file": "login.spec.js",
+      "title": "should reject unsupported role",
+      "status": "failed",
+      "duration": 724,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-19",
+      "file": "logout.spec.js",
+      "title": "head - should logout successfully and invalidate token",
+      "status": "failed",
+      "duration": 820,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-19",
+      "file": "logout.spec.js",
+      "title": "monitor - should logout successfully and invalidate token",
+      "status": "failed",
+      "duration": 862,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-19",
+      "file": "logout.spec.js",
+      "title": "student - should logout successfully and invalidate token",
+      "status": "failed",
+      "duration": 778,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-19",
+      "file": "logout.spec.js",
+      "title": "should reject logout without authorization token",
+      "status": "passed",
+      "duration": 825,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-19",
+      "file": "logout.spec.js",
+      "title": "should reject logout with invalid token",
+      "status": "passed",
+      "duration": 800,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "registers institution successfully - case 1",
+      "status": "passed",
+      "duration": 1053,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "registers institution successfully - case 2",
+      "status": "passed",
+      "duration": 1052,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "registers institution successfully - case 3",
+      "status": "passed",
+      "duration": 1036,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "registers institution successfully - case 4",
+      "status": "passed",
+      "duration": 1051,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "registers institution successfully - case 5",
+      "status": "passed",
+      "duration": 1045,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "registers institution without optional head.attributes",
+      "status": "failed",
+      "duration": 924,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects missing institution.name",
+      "status": "passed",
+      "duration": 739,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects missing institution.address",
+      "status": "passed",
+      "duration": 747,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects missing institution.city",
+      "status": "passed",
+      "duration": 848,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects missing institution.pincode",
+      "status": "passed",
+      "duration": 713,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects missing head.name",
+      "status": "passed",
+      "duration": 767,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects missing head.email",
+      "status": "passed",
+      "duration": 807,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects missing head.phone",
+      "status": "passed",
+      "duration": 878,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects an empty JSON object",
+      "status": "passed",
+      "duration": 724,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects an invalid email address",
+      "status": "passed",
+      "duration": 806,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects invalid type for institution.name",
+      "status": "passed",
+      "duration": 753,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects invalid type for institution.address",
+      "status": "passed",
+      "duration": 778,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects invalid type for institution.city",
+      "status": "passed",
+      "duration": 765,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects invalid type for institution.pincode",
+      "status": "passed",
+      "duration": 788,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects invalid type for head.name",
+      "status": "passed",
+      "duration": 816,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects invalid type for head.email",
+      "status": "passed",
+      "duration": 771,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects invalid type for head.phone",
+      "status": "passed",
+      "duration": 774,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects invalid type for head.attributes",
+      "status": "passed",
+      "duration": 781,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects non-JSON request",
+      "status": "failed",
+      "duration": 1114,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects unknown attributes",
+      "status": "passed",
+      "duration": 804,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects duplicate institution registration",
+      "status": "failed",
+      "duration": 1401,
+      "retries": 0
+    },
+    {
+      "story": "WIZ-14",
+      "file": "registrations.spec.js",
+      "title": "rejects duplicate Head email / UID",
+      "status": "failed",
+      "duration": 1510,
+      "retries": 0
+    }
+  ]
 }
