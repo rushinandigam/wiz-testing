@@ -55,7 +55,7 @@ jobs:
 
       - name: Generate sanitized results
         if: always()
-        run: node scripts/sanitize-report.mjs
+        run: node scripts/sanitize-report.js
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
