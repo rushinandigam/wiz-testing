@@ -2,6 +2,9 @@
 name: Wiz API Tests and Dashboard
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
