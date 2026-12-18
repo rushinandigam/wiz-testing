@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta
+    name="description"
+    content="Wiz API automated testing dashboard"
+  />
+
+  <title>Wiz API Testing Dashboard</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <main class="container">
+
+    <header class="header">
+      <div>
+        <p class="eyebrow">KOYYA ENTERPRISES</p>
+        <h1>Wiz API Testing</h1>
+        <p class="subtitle">
+          Automated API quality and test execution dashboard
+        </p>
+      </div>
+
+      <div class="live-indicator">
+        <span></span>
+        Latest Results
+      </div>
+    </header>
+
+    <section class="meta">
+      <div>
+        <span>Project</span>
+        <strong>Wiz</strong>
+      </div>
+
+      <div>
+        <span>Test Framework</span>
+        <strong>Playwright</strong>
+      </div>
+
+      <div>
+        <span>Environment</span>
+        <strong>Configured API environment</strong>
+      </div>
+
+      <div>
+        <span>Last Updated</span>
+        <strong id="updatedAt">Loading...</strong>
+      </div>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card">
+        <span>Total Tests</span>
+        <strong id="total">0</strong>
+      </article>
+
+      <article class="stat-card passed">
+        <span>Passed</span>
+        <strong id="passed">0</strong>
+      </article>
+
+      <article class="stat-card failed">
+        <span>Failed</span>
+        <strong id="failed">0</strong>
+      </article>
+
+      <article class="stat-card skipped">
+        <span>Skipped</span>
+        <strong id="skipped">0</strong>
+      </article>
+
+      <article class="stat-card flaky">
+        <span>Flaky</span>
+        <strong id="flaky">0</strong>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <h2>Jira Story Coverage</h2>
+          <p>Test results grouped by implementation story</p>
+        </div>
+      </div>
+
+      <div id="storyCoverage" class="story-list"></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <h2>Test Execution Details</h2>
+          <p>Individual API test case results</p>
+        </div>
+
+        <select id="filter">
+          <option value="all">All tests</option>
+          <option value="passed">Passed</option>
+          <option value="failed">Failed</option>
+          <option value="skipped">Skipped</option>
+          <option value="flaky">Flaky</option>
+        </select>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Jira Story</th>
+              <th>Test Case</th>
+              <th>Status</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+
+          <tbody id="testResults">
+            <tr>
+              <td colspan="4">Loading results...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <p>Wiz API Testing Dashboard · Automated with Playwright</p>
+      <p>Public summary only · No API credentials or response data displayed</p>
+    </footer>
+
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

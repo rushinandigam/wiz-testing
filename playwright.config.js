@@ -1,52 +1,36 @@
 import { defineConfig, devices } from '@playwright/test';
+import dotenv from 'dotenv'; 
+
+// loading the environment variables 
+dotenv.config(); 
+
 
 export default defineConfig({
   testDir: './src',
- 
-  fullyParallel: true,
-  
-  forbidOnly: !!process.env.CI,
- 
-  retries: process.env.CI ? 2 : 0,
- 
-  workers: process.env.CI ? 1 : undefined,
-  
+
+
   reporter: [
-    ['line'] , 
-    ['allure-playwright', { outputFolder: 'allure-results' }]
+    ['list'],
+    ['json', { outputFile: 'test-results/results.json' }],
+    ['html', {
+      outputFolder: 'playwright-report',
+      open: 'never',
+    }],
   ],
  
   use: {
-    screenshot: 'only-on-failure',
-    video: 'retain-on-failure',
+
+    baseURL: process.env.API_BASE_URL ,
     trace: 'retain-on-failure',
   },
 
-  /* Configure projects for major browsers */
   projects: [
     {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
     },
 
-    {
-      name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
-    },
-
-    {
-      name: 'webkit',
-      use: { ...devices['Desktop Safari'] },
-    },
-
+  ], 
   
-  ],
-
-  /* Run your local dev server before starting the tests */
-  // webServer: {
-  //   command: 'npm run start',
-  //   url: 'http://localhost:3000',
-  //   reuseExistingServer: !process.env.CI,
-  // },
 });
 
