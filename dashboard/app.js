@@ -29,7 +29,7 @@ function renderTests(filter = 'all') {
   if (!filtered.length) {
     const row = element('tr');
     const cell = element('td', '', 'No test results available.');
-    cell.colSpan = 4;
+    cell.colSpan = 3;
     row.append(cell);
     tbody.append(row);
     return;
@@ -38,7 +38,6 @@ function renderTests(filter = 'all') {
   for (const test of filtered) {
     const row = element('tr');
 
-    const story = element('td', '', test.story);
     const title = element('td', '', test.title);
 
     const statusCell = element('td');
@@ -55,7 +54,7 @@ function renderTests(filter = 'all') {
       `${(test.duration / 1000).toFixed(2)}s`
     );
 
-    row.append(story, title, statusCell, duration);
+    row.append(title, statusCell, duration);
     tbody.append(row);
   }
 }
