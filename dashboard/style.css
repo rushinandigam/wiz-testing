@@ -135,41 +135,6 @@ h1 {
   font-size: 13px;
 }
 
-.story-list {
-  display: grid;
-  gap: 16px;
-}
-
-.story {
-  display: grid;
-  grid-template-columns: 100px 1fr 110px;
-  gap: 16px;
-  align-items: center;
-}
-
-.story-name {
-  font-weight: 700;
-  font-size: 14px;
-}
-
-.progress {
-  height: 9px;
-  background: #e9edf4;
-  border-radius: 20px;
-  overflow: hidden;
-}
-
-.progress-inner {
-  height: 100%;
-  background: #16a34a;
-}
-
-.story-count {
-  text-align: right;
-  color: #64748b;
-  font-size: 12px;
-}
-
 .table-wrapper {
   overflow-x: auto;
 }
@@ -255,9 +220,5 @@ footer {
 
   .stats {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .story {
-    grid-template-columns: 75px 1fr 75px;
   }
 }

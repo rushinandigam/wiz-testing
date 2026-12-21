@@ -1,12 +1,3 @@
-const storyNames = {
-  'WIZ-14': 'Institution Registration',
-  'WIZ-15': 'Login API',
-  'WIZ-16': 'Password Change API',
-  'WIZ-17': 'Password Recovery API',
-  'WIZ-19': 'Logout API',
-  Other: 'Other Tests',
-};
-
 let allTests = [];
 
 function element(tag, className, text) {
@@ -25,43 +16,6 @@ function renderStats(data) {
 
   document.getElementById('updatedAt').textContent =
     Number.isNaN(date.getTime()) ? 'Unknown' : date.toLocaleString();
-}
-
-function renderStories(tests) {
-  const container = document.getElementById('storyCoverage');
-  container.replaceChildren();
-
-  const stories = Object.keys(storyNames);
-
-  for (const story of stories) {
-    const items = tests.filter((test) => test.story === story);
-
-    if (items.length === 0) continue;
-
-    const passed = items.filter((test) => test.status === 'passed').length;
-    const percentage = Math.round((passed / items.length) * 100);
-
-    const row = element('div', 'story');
-    const name = element(
-      'div',
-      'story-name',
-      `${story} · ${storyNames[story]}`
-    );
-
-    const progress = element('div', 'progress');
-    const inner = element('div', 'progress-inner');
-    inner.style.width = `${percentage}%`;
-    progress.append(inner);
-
-    const count = element(
-      'div',
-      'story-count',
-      `${passed}/${items.length} passed`
-    );
-
-    row.append(name, progress, count);
-    container.append(row);
-  }
 }
 
 function renderTests(filter = 'all') {
@@ -121,7 +75,6 @@ async function loadDashboard() {
     allTests = Array.isArray(data.tests) ? data.tests : [];
 
     renderStats(data);
-    renderStories(allTests);
     renderTests();
   } catch {
     document.getElementById('testResults').textContent =
